@@ -3,7 +3,7 @@
 // O axios monta a requisição, envia e já devolve a resposta convertida de JSON.
 
 // Endereço da API. Depois do deploy, troque pelo endereço do Render.
-const API = "https://streamverse-backend-we1d.onrender.com";;
+const API = "https://streamverse-backend-we1d.onrender.com";
 
 // ===== Conteúdos =====
 
